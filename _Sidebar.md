@@ -1,1 +1,0 @@
-[Docs](https://docs.microsoft.com/ru-ru/dotnet/csharp/programming-guide/)Sidebar
